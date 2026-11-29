@@ -18,9 +18,9 @@ export const featuredHomeSlides: FeaturedHomeSlide[] = [
     image: assetPath("/images/products/client/web/nov-2026/queso-cheddar-cliente.webp"),
     category: "Quesos",
     label: "Queso Cheddar",
-    alt: "Queso Cheddar Navarro disponible en Cremería D’Oly",
-    width: 812,
-    height: 1313,
+    alt: "Queso Cheddar disponible en Cremería D’Oly",
+    width: 1536,
+    height: 1024,
     fit: "contain",
     productId: "queso-cheddar"
   },
@@ -30,8 +30,8 @@ export const featuredHomeSlides: FeaturedHomeSlide[] = [
     category: "Quesos",
     label: "Selección artesanal",
     alt: "Selección artesanal de quesos con hierbas y chiles",
-    width: 1280,
-    height: 720,
+    width: 1536,
+    height: 1024,
     fit: "contain"
   },
   {
@@ -40,8 +40,8 @@ export const featuredHomeSlides: FeaturedHomeSlide[] = [
     category: "Quesos",
     label: "Selección gourmet",
     alt: "Cuñas de queso gourmet sobre una tabla de madera",
-    width: 720,
-    height: 505,
+    width: 1536,
+    height: 1024,
     fit: "contain"
   },
   {
@@ -50,8 +50,8 @@ export const featuredHomeSlides: FeaturedHomeSlide[] = [
     category: "Despensa gourmet",
     label: "Flor de Jamaica",
     alt: "Flor de Jamaica disponible en Cremería D’Oly",
-    width: 720,
-    height: 907,
+    width: 1199,
+    height: 1312,
     fit: "contain",
     productId: "flor-jamaica"
   },
@@ -61,8 +61,8 @@ export const featuredHomeSlides: FeaturedHomeSlide[] = [
     category: "Despensa gourmet",
     label: "Pesto + Ravioli",
     alt: "Pesto rojo, pesto genovés y ravioli disponibles en Cremería D’Oly",
-    width: 720,
-    height: 481,
+    width: 1536,
+    height: 1024,
     fit: "contain"
   }
 ];
